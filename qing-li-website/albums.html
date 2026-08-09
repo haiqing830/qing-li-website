@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Albums | Qing Li</title>
+    <meta name="description" content="钢琴家李庆的录音专辑。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-name">Qing Li</span>
+          <span class="brand-role">Pianist</span>
+        </a>
+        <div class="nav-links">
+          <a href="bio.html">Biography</a>
+          <a href="albums.html" aria-current="page">Albums</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+        </button>
+      </nav>
+      <div class="mobile-nav" id="mobile-nav">
+        <a href="bio.html">Biography</a>
+        <a href="albums.html" aria-current="page">Albums</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="page-wrap">
+        <h1 class="page-title">Albums</h1>
+
+        <article class="album">
+          <div class="album-cover" aria-label="Album cover placeholder">
+            致敬贝多芬
+          </div>
+          <!-- 有封面图后改为：
+          <div class="album-cover">
+            <img src="images/hommage-a-beethoven.jpg" alt="致敬贝多芬 album cover" />
+          </div>
+          -->
+          <div>
+            <p class="album-meta">Passavant Musique · 2021</p>
+            <h2 class="album-title">致敬贝多芬</h2>
+            <p class="album-desc">
+              个人独奏专辑，由法国唱片公司 Passavant Musique
+              录制出版。专辑凝聚了李庆在旅法期间跟随钢琴家 Éric
+              Heidsieck 系统研习贝多芬作品的艺术成果，发行后获得业内一致好评。
+            </p>
+            <!-- 有购买/流媒体链接后取消注释：
+            <a class="album-link" href="#" target="_blank" rel="noopener noreferrer">Buy / Stream</a>
+            -->
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-copy">&copy; <span id="year"></span> Qing Li Pianist</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

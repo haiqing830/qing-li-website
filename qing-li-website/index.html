@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Qing Li | Pianist</title>
+    <meta
+      name="description"
+      content="旅美/法青年钢琴家李庆，巴黎高等师范音乐学院首位华人钢琴教授。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html" aria-current="page">
+          <span class="brand-name">Qing Li</span>
+          <span class="brand-role">Pianist</span>
+        </a>
+        <div class="nav-links">
+          <a href="bio.html">Biography</a>
+          <a href="albums.html">Albums</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+        </button>
+      </nav>
+      <div class="mobile-nav" id="mobile-nav">
+        <a href="bio.html">Biography</a>
+        <a href="albums.html">Albums</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="home-hero">
+        <div class="home-content">
+          <h1 class="home-name">Qing Li</h1>
+          <p class="home-zh">李庆</p>
+          <p class="home-tagline">
+            旅美／法青年钢琴家<br />
+            巴黎高等师范音乐学院首位华人钢琴教授
+          </p>
+          <a class="home-cta" href="bio.html">Biography</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-copy">&copy; <span id="year"></span> Qing Li Pianist</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biography | Qing Li</title>
+    <meta
+      name="description"
+      content="旅美/法青年钢琴家李庆的个人简介与艺术履历。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-name">Qing Li</span>
+          <span class="brand-role">Pianist</span>
+        </a>
+        <div class="nav-links">
+          <a href="bio.html" aria-current="page">Biography</a>
+          <a href="albums.html">Albums</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+        </button>
+      </nav>
+      <div class="mobile-nav" id="mobile-nav">
+        <a href="bio.html" aria-current="page">Biography</a>
+        <a href="albums.html">Albums</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="bio-layout">
+        <div class="bio-portrait">
+          <img src="images/portrait.jpg" alt="Qing Li" />
+        </div>
+
+        <div class="bio-content">
+          <h1 class="page-title">Biography</h1>
+          <div class="bio-body">
+            <p class="lead reveal">
+              旅美／法青年钢琴家李庆，现任教于巴黎高等师范音乐学院（École Normale de
+              Musique de Paris），成为该校建校以来首位华人钢琴教授。
+            </p>
+            <p class="reveal">
+              出生于音乐世家，幼年由奶奶、父亲启蒙钢琴教育，后考入上海音乐学院附中。2009年赴美国，先后在奥柏林音乐学院（Oberlin
+              Conservatory）、新英格兰音乐学院（New England
+              Conservatory）学习，并于2016年毕业于耶鲁大学（Yale
+              University）获得硕士学位。随后移居法国，就读于巴黎高等师范音乐学院，并于2020年获得该校最高级别艺术家文凭以及科尔托大奖
+              Prix Cortot。随后留校任教并签约法国经纪公司
+              Phrase，开启了在欧洲的演奏生涯，先后在法国、摩纳哥、葡萄牙、波兰、维也纳、荷兰、摩洛哥等地成功举办独奏音乐会，广受好评。多次受邀在法国国家电台节目
+              Génération France Musique Le
+              Live表演，并活跃在法国众多知名音乐节，包括诺昂肖邦音乐节（Nohant Festival
+              Chopin）、巴黎肖邦音乐节（Festival Chopin Paris）、Festival les Piano Folies
+              Le Touquet、Festival l’esprit du piano Bordeaux、Festival Les
+              Pianissimes、Festival Piano en Valois。
+            </p>
+            <p class="reveal">
+              在旅法期间跟随法国著名钢琴家 Éric Heidsieck（科尔托和肯普夫的学生）系统地学习了大量贝多芬和德彪西的作品，并于2021年由法国唱片公司
+              Passavant Musique 录制出版了个人独奏专辑《致敬贝多芬》，获得业内一致好评。
+            </p>
+
+            <p class="section-label reveal">国际比赛获奖</p>
+            <ul class="awards reveal">
+              <li>法国阿尔伯特·鲁塞尔（Albert Roussel）国际钢琴比赛</li>
+              <li>葡萄牙维塞乌（Viseu）国际钢琴比赛</li>
+              <li>美国 Richmond 国际钢琴比赛</li>
+              <li>法国科尔托奖 Prix Cortot</li>
+            </ul>
+
+            <p class="section-label reveal">主要老师</p>
+            <p class="teachers reveal">周挺、陈宏宽、Marian Rybicki</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-copy">&copy; <span id="year"></span> Qing Li Pianist</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
